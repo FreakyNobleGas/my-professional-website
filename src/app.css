@@ -4,10 +4,8 @@
   --color-scheme: dark;
 }
 
-@variant dark (&:where(.dark, .dark *));
+@custom-variant dark (&:where(.dark, .dark *));
 
 @import '@skeletonlabs/skeleton';
-@import '@skeletonlabs/skeleton/optional/presets';
 @import '@skeletonlabs/skeleton/themes/modern';
 
-@source '../node_modules/@skeletonlabs/skeleton-svelte/dist';

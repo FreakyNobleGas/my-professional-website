@@ -1,8 +1,8 @@
 <script lang="ts">
-  import Card from '$lib/card.svelte';
-  import ProjectCard from '$lib/project-card.svelte';
-  import experience from '$lib/data/experience.json';
-  import projects from '$lib/data/projects.json';
+  import Card from '#lib/card.svelte';
+  import ProjectCard from '#lib/project-card.svelte';
+  import experience from '#lib/data/experience.json';
+  import projects from '#lib/data/projects.json';
 
   const sections = ['About', 'Experience', 'Projects'];
 
