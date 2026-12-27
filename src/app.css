@@ -9,3 +9,8 @@
 @import '@skeletonlabs/skeleton';
 @import '@skeletonlabs/skeleton/themes/modern';
 
+/* Set directly so that dark mode tools, such as Brave's Night Mode, keep the page color */
+html,
+body {
+  background-color: var(--color-surface-950);
+}
