@@ -14,3 +14,10 @@ html,
 body {
   background-color: var(--color-surface-950);
 }
+
+/* Make the body cover the whole page, including the space above the content. Night Mode paints
+   anything outside the body black. */
+body {
+  display: flow-root;
+  min-height: 100vh;
+}
